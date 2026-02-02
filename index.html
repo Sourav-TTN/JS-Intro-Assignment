@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment-1</title>
+
+    <style>
+      body {
+        padding: 2rem;
+      }
+
+      .section {
+        margin-bottom: 2rem;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 2rem;
+        flex-wrap: wrap;
+      }
+
+      button {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .result {
+        margin-top: 1rem;
+        font-size: 1.1rem;
+        min-height: 1.5em;
+        font-size: 20px;
+        color: red;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="section">
+      <div class="row">
+        <p>Calculate Simple Interest:</p>
+        <button onclick="calculateSimpleInterest()">Click Here</button>
+      </div>
+      <p id="si" class="result"></p>
+    </div>
+
+    <div class="section">
+      <div class="row">
+        <p>Test Palindrome String:</p>
+        <button onclick="checkPalindrome()">Click Here</button>
+      </div>
+      <p id="palindrome" class="result"></p>
+    </div>
+
+    <div class="section">
+      <div class="row">
+        <p>Calculate Area of Circle:</p>
+        <button onclick="calculateAreaOfCircle()">Click Here</button>
+      </div>
+      <p id="circle" class="result"></p>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
